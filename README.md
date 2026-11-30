@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @SurajUranw
 - Full Stack AI Engineer | Blockchain Developer - Solidity, EVM Smart Contracts, DeFi, RWA & Cross-Chain | AWS, Docker & Automated Web Deployment
 
-- 👀 Skilled in MS EXCEL, HTML, CSS, SCSS, BOOTSTRAP, JAVASCRIPT, JQUERY, TYPESCRIPT, ANGULAR, ANGULAR MATERIAL, EXPRESS JS, NODE JS, MYSQL, MONGODB, PUG, EJS. 
-- And familiar with: C, C++, C#, CORE JAVA, PHP, ASP.NET, OOP, DBMS, ALGORITHM & DATA STRUCTURE.
-- 🌱 I’m currently learning MEAN, MERN & LAMP Stack.
+- 👀 Technologies & Tools: React.js, Next.js, Angular, Node.js, MySQL, MongoDB, Web3.js, Ethers.js, Ethereum, Hardhat, Foundry, CloudPanel, AWS, Docker, Kubernetes, Claude, and Google Antigravity.
+- Languages: C/C++, Java, Solidity, JavaScript, TypeScript, SQL, PHP, HTML, CSS, Bootstrap, and Tailwind CSS.
+- 🌱 I’m currently learning MEAN, MERN & Blockchain Development.
 - 💞️ I’m looking to collaborate on Web Development Projects.
 - 📫 Reach me out: surajuranw@gmail.com  
 
